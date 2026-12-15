@@ -6,7 +6,7 @@ FretVela is a guitar fretboard learning web app for phones, tablets, and desktop
 
 ## Development status
 
-**MVP 0.2.3 — implemented, with runtime validation pending.** The version is defined in the footer and VERSION constant in [index.html](index.html). The app uses standalone HTML, CSS and JavaScript, browser local storage, and generated WAV audio.
+**MVP 0.2.4 — implemented, with runtime validation pending.** The version is defined in the footer and VERSION constant in [index.html](index.html). The app uses standalone HTML, CSS and JavaScript, browser local storage, and generated WAV audio.
 
 The status below describes source-code implementation, not a claim that all features have passed browser or device testing.
 
@@ -32,6 +32,9 @@ Evidence: [index.html](index.html) — start, answer, board, practice, sound, se
 Evidence: [index.html](index.html) — ivPairs, ivStart, ivAnswer, ivSound, intervalUI, ivNext.
 
 ### Reference
+
+- Open **Geometry** from the practice shortcut or Reference. Compare 27 vertical diagrams across 12 intervals, switch direction, and read string numbers and signed fret offsets. **Notes** and **By string** retain the original maps. Expand the same-fret rules below them.
+- See [UI decisions and verification](docs/INTERVAL_UI.md) for the diagram conventions and remaining checks.
 - Full six-string note map for frets 0–12, natural-note highlighting, sharp/flat/both notation.
 - Relative interval shape cards from minor second to octave, selectable root string and direction, with a fixed reference root at fret 6 and targets within ±4 frets.
 - Same-fret ascending rules: one string = P4, two strings = m7; subtract one semitone when crossing G–B.
